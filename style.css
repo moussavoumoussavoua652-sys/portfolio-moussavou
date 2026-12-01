@@ -1,0 +1,488 @@
+/* =========================================================
+   PORTFOLIO PROFESSIONNEL
+   MOUSSAVOU MOUSSAVOU ALAIN JUNIOR
+   ========================================================= */
+
+/* COULEURS PRINCIPALES */
+
+:root {
+    --primary: #168b68;
+    --primary-dark: #106b50;
+    --secondary: #e8f3ef;
+    --dark: #172b25;
+    --light: #f6faf8;
+    --white: #ffffff;
+    --muted: #6c7b75;
+    --shadow: 0 12px 35px rgba(23, 43, 37, .10);
+    --radius: 16px;
+}
+
+/* PARAMÈTRES GÉNÉRAUX */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Open Sans", Arial, sans-serif;
+    color: var(--muted);
+    background: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--dark);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: all .25s ease;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+/* COULEURS */
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+.bg-light {
+    background-color: var(--light) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary) !important;
+}
+
+/* BOUTONS */
+
+.btn {
+    border-radius: 9px;
+    font-weight: 700;
+    transition: all .25s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(22, 139, 104, .22);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 82px;
+    transition: all .3s ease;
+    z-index: 1030;
+}
+
+.navbar.scrolled {
+    min-height: 68px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.09) !important;
+}
+
+.navbar-brand h1 {
+    font-size: clamp(1.05rem, 2vw, 1.45rem);
+}
+
+.navbar-nav .nav-link {
+    color: var(--dark);
+    font-size: .92rem;
+    font-weight: 700;
+    padding: 12px 13px !important;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--primary);
+}
+
+/* ACCUEIL */
+
+#home {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    padding-top: 110px;
+    padding-bottom: 65px;
+}
+
+#home h1 {
+    font-size: clamp(2.7rem, 6vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+#home h3 {
+    font-size: 1.45rem;
+}
+
+#home h2.typed-text-output {
+    min-height: 42px;
+    color: var(--primary);
+    font-size: clamp(1.25rem, 2.6vw, 2rem);
+    font-weight: 700;
+}
+
+#home .col-lg-6 > img {
+    display: block;
+    width: min(100%, 440px);
+    max-height: 520px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+#home .btn-play {
+    display: none;
+}
+
+/* SECTIONS */
+
+.container-xxl,
+.container-fluid {
+    position: relative;
+}
+
+#about,
+#skill,
+#project,
+#team,
+#contact {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.display-5 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -.8px;
+}
+
+/* À PROPOS */
+
+#about .years {
+    min-width: 105px;
+    padding: 12px 15px;
+    background: var(--secondary);
+    border-radius: var(--radius);
+}
+
+#about .years h1 {
+    color: var(--primary);
+    font-size: 3.5rem;
+}
+
+#about img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+#about .d-flex.align-items-center.mb-3 {
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* COMPÉTENCES */
+
+.skill {
+    margin-bottom: 24px !important;
+}
+
+.skill h6 {
+    color: var(--dark);
+    margin-bottom: 9px;
+}
+
+.progress {
+    height: 9px;
+    overflow: hidden;
+    background: #e7eeeb;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    width: 0;
+    border-radius: 20px;
+    transition: width 1.2s ease;
+}
+
+.nav-pills .nav-link {
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.nav-pills .nav-link.active {
+    background: var(--primary);
+}
+
+/* SERVICES */
+
+#service {
+    padding: 85px 0 55px;
+    background: var(--light);
+}
+
+#service .service-card {
+    height: 100%;
+    padding: 28px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* PROJETS */
+
+#project .portfolio-container {
+    margin-top: 15px;
+}
+
+.portfolio-item {
+    margin-bottom: 24px;
+}
+
+.portfolio-img {
+    position: relative;
+    background: var(--secondary);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.portfolio-img > img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.portfolio-img:hover > img {
+    transform: scale(1.04);
+}
+
+.portfolio-btn {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: rgba(15, 48, 37, .48);
+    opacity: 0;
+    transition: opacity .3s ease;
+}
+
+.portfolio-img:hover .portfolio-btn {
+    opacity: 1;
+}
+
+#portfolio-flters li {
+    display: inline-block;
+    cursor: pointer;
+    color: var(--muted);
+    font-weight: 700;
+    padding: 7px 0;
+}
+
+#portfolio-flters li.active,
+#portfolio-flters li:hover {
+    color: var(--primary);
+}
+
+/* ÉQUIPE */
+
+#team .team-item {
+    overflow: hidden;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+#team .team-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+#team .team-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* CONTACT */
+
+#contact {
+    background: var(--light);
+}
+
+#contact h3 {
+    font-size: 1.2rem;
+    overflow-wrap: anywhere;
+}
+
+#contact .form-control {
+    border: 1px solid #dce7e2;
+    border-radius: 9px;
+    min-height: 56px;
+}
+
+#contact textarea.form-control {
+    min-height: 120px;
+}
+
+#contact .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 .2rem rgba(22,139,104,.12);
+}
+
+#contact .btn-square {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+}
+
+/* BOUTON RETOUR EN HAUT */
+
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 999;
+    width: 45px;
+    height: 45px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+}
+
+.back-to-top.show {
+    display: flex;
+}
+
+/* ÉCRAN DE CHARGEMENT */
+
+#spinner {
+    z-index: 2000;
+    transition: opacity .4s ease, visibility .4s ease;
+}
+
+#spinner.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* TABLETTES */
+
+@media (max-width: 991.98px) {
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .navbar-collapse {
+        background: white;
+        padding: 12px 18px 20px;
+        box-shadow: 0 12px 20px rgba(0,0,0,.06);
+    }
+
+    .navbar-nav .nav-link {
+        padding: 9px 0 !important;
+    }
+
+    #home {
+        min-height: auto;
+        text-align: center;
+        padding-top: 125px;
+    }
+
+    #home .d-flex {
+        justify-content: center;
+    }
+
+    #home .col-lg-6 > img {
+        max-height: 420px;
+        margin-top: 25px;
+    }
+
+    #about,
+    #skill,
+    #project,
+    #team,
+    #contact {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+}
+
+/* TÉLÉPHONES */
+
+@media (max-width: 575.98px) {
+
+    #home h1 {
+        letter-spacing: -1px;
+    }
+
+    #home .d-flex {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-top: 25px !important;
+    }
+
+    #home .btn {
+        width: 100%;
+        margin: 0 !important;
+    }
+
+    #about .years {
+        min-width: 85px;
+    }
+
+    #about .years h1 {
+        font-size: 2.7rem;
+    }
+
+    #about img {
+        height: 170px;
+    }
+
+    .portfolio-img > img {
+        height: 220px;
+    }
+
+    #team .team-item img {
+        height: 250px;
+    }
+
+    #contact h3 {
+        font-size: 1rem;
+    }
+}
